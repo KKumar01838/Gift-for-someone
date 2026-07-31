@@ -1,0 +1,1365 @@
+Gift for someone special
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>For someone special ❤️</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Arial',sans-serif;
+}
+
+
+body{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+
+overflow:hidden;
+
+}
+
+
+
+/* ALL PAGES */
+
+.page{
+
+display:none;
+
+background:white;
+
+width:90%;
+
+max-width:430px;
+
+padding:30px;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+animation:fade .6s;
+
+}
+
+
+
+.active{
+
+display:block;
+
+}
+
+
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:scale(.7);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+
+
+h1{
+
+color:#ff4081;
+
+margin-bottom:15px;
+
+}
+
+
+
+h2{
+
+color:#ff4081;
+
+}
+
+
+
+p{
+
+font-size:18px;
+
+line-height:1.6;
+
+color:#444;
+
+}
+
+
+
+button{
+
+background:#ff4081;
+
+color:white;
+
+border:none;
+
+padding:14px 25px;
+
+border-radius:30px;
+
+font-size:17px;
+
+margin:10px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+
+
+input{
+
+width:85%;
+
+padding:13px;
+
+border-radius:25px;
+
+border:2px solid #ff4081;
+
+text-align:center;
+
+font-size:16px;
+
+}
+
+
+
+.heart{
+
+position:absolute;
+
+font-size:25px;
+
+animation:fall 5s linear infinite;
+
+}
+
+
+
+@keyframes fall{
+
+from{
+
+top:100vh;
+
+opacity:1;
+
+}
+
+to{
+
+top:-10vh;
+
+opacity:0;
+
+}
+
+}
+
+
+
+/* LOVE LOCK */
+
+.lock{
+
+font-size:70px;
+
+animation:pulse 1.5s infinite;
+
+}
+
+
+@keyframes pulse{
+
+50%{
+
+transform:scale(1.2);
+
+}
+
+}
+
+
+
+/* MITHOO BUTTON */
+
+#mithooBtn{
+
+animation:glow 1.5s infinite;
+
+}
+
+
+
+@keyframes glow{
+
+50%{
+
+box-shadow:0 0 30px #ff4081;
+
+}
+
+}
+
+
+
+.wrong{
+
+background:#777;
+
+}
+
+
+
+#error{
+
+color:Purple;
+
+font-weight:bold;
+
+}
+
+
+#message{
+
+color:#ff4081;
+
+font-weight:bold;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- PASSWORD PAGE -->
+
+
+<div class="page active" id="lockPage">
+
+
+<div class="lock">
+
+🔒❤️
+
+</div>
+
+
+<h1>
+Secret Love Vault
+</h1>
+
+
+<p>
+
+🎯 Mission:
+
+<br>
+
+Make my cutie Smile 😍
+
+
+<br><br>
+
+Access allowed for only one special person ❤️
+
+</p>
+
+
+
+<input id="password" placeholder="Enter secret password">
+
+
+<br>
+
+
+<button onclick="unlock()">
+
+Unlock Surprise 🔐
+
+</button>
+
+
+<p id="error"></p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- PAGE 1 -->
+
+
+<div class="page" id="page1">
+
+
+<h1>
+Hello Cutie ❤️
+</h1>
+
+
+<p>
+
+Before entering this surprise...
+
+<br><br>
+
+Who are you? 🤔
+
+</p>
+
+
+
+<button class="wrong" onclick="wrongChoice(this)">
+
+Sudha
+
+</button>
+
+
+
+<button class="wrong" onclick="wrongChoice(this)">
+
+Preeti
+
+</button>
+
+
+
+<button class="wrong" onclick="wrongChoice(this)">
+
+Wellsy
+
+</button>
+
+
+
+<br>
+
+
+<button id="mithooBtn" onclick="nextPage(2)">
+
+Mithoo ❤️
+
+</button>
+
+
+<p id="message"></p>
+
+
+</div>
+<!-- PAGE 2 : BEAUTY SCANNER -->
+
+
+<div class="page" id="page2">
+
+
+<h1>
+😍 Mithoo Beauty Scanner
+</h1>
+
+
+<p id="scanText">
+
+Starting beauty scan... 🔍❤️
+
+</p>
+
+
+<br>
+
+
+<div style="font-size:60px;">
+
+👀✨
+
+</div>
+
+
+
+<h2 id="scanComplete" style="display:none;">
+
+❤️ Scan Complete ❤️
+
+</h2>
+
+
+
+<p id="beautyResult" style="display:none;">
+
+
+<b>Results Found:</b>
+
+
+<br><br>
+
+
+👀 Eyes:
+
+<br>
+
+Extremely beautiful...
+
+Warning: May hypnotize people 😜
+
+
+<br><br>
+
+
+✨ Eyelashes:
+
+<br>
+
+Danger level: HIGH ⚠️
+
+Someone may forget everything while looking at them ❤️
+
+
+<br><br>
+
+
+😊 Dimples:
+
+<br>
+
+Two cute dimples detected...
+
+Cause: Instant happiness 🥰
+
+
+<br><br>
+
+
+Final Result:
+
+<br>
+
+Mithoo is officially 100% adorable ❤️
+
+
+</p>
+
+
+
+<button onclick="nextPage(3)">
+
+Next Surprise 💕
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- PAGE 3 : HEART FEELINGS -->
+
+
+<div class="page" id="page3">
+
+
+<h1>
+
+❤️ Something From My Heart
+
+</h1>
+
+
+
+<div id="heartbeat">
+
+❤️
+
+</div>
+
+
+
+<p>
+
+
+<b>Mithoo ❤️</b>
+
+
+<br><br>
+
+
+There is something I really want to tell you...
+
+
+<br><br>
+
+
+I don't want to lose you.
+
+
+<br><br>
+
+
+I want to enjoy every single moment with you till it lasts.
+
+
+<br><br>
+
+
+Every laugh, every silly fight, every random conversation and every small memory means a lot to me.
+
+
+<br><br>
+
+
+Life is made of moments...
+
+and I want to make every moment with you special.
+
+
+<br><br>
+
+
+I don't know what tomorrow brings,
+
+but today I am grateful that you are part of my life ❤️
+
+
+<br><br>
+
+
+I hope we keep choosing each other,
+
+supporting each other,
+
+and creating beautiful memories together.
+
+
+<br><br>
+
+
+I want time to stop when I am with you ❤️
+
+
+</p>
+
+
+
+<button onclick="nextPage(4)">
+
+Continue 😍
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- PAGE 4 : CRIME REPORT -->
+
+
+<div class="page" id="page4">
+
+
+<div style="font-size:60px;">
+
+🚨
+
+</div>
+
+
+
+<h1>
+
+MITHOO CRIME REPORT 😜
+
+</h1>
+
+
+
+<div style="background:#fff3cd;padding:20px;border-radius:15px;">
+
+
+
+<p>
+
+
+<b>
+Case Number:
+</b>
+
+143 ❤️
+
+
+<br><br>
+
+
+<b>
+Suspect:
+</b>
+
+Mithoo 😇
+
+
+<br><br>
+
+
+<b>
+Charges:</b>
+
+
+<br><br>
+
+
+☑ Stealing my attention 😍
+
+
+<br>
+
+☑ Making me smile randomly 😂
+
+
+<br>
+
+☑ Looking too cute without permission 😜
+
+
+<br>
+
+☑ Taking permanent space in my heart ❤️
+
+
+<br>
+
+☑ Making me miss you when you are not around 🥺
+
+
+<br><br>
+
+
+
+<b>
+Evidence:
+</b>
+
+
+<br><br>
+
+
+👀 Beautiful eyes
+
+<br>
+
+😊 Two dangerous dimples
+
+<br>
+
+😁 Killer smile
+
+<br>
+
+❤️ Unlimited cuteness
+
+
+<br><br>
+
+
+<b>
+Final Judgment:
+</b>
+
+
+<br><br>
+
+
+Guilty of being the most adorable person ❤️
+
+
+<br><br>
+
+
+<b>
+Punishment:
+</b>
+
+
+<br>
+
+
+Stay with me till it last 😌❤️ and baato ko gol gol na ghumaye 😜
+
+
+
+</p>
+
+
+
+</div>
+
+
+
+<button onclick="nextPage(5)">
+
+Open Final Gift 🎁
+
+</button>
+
+
+
+</div>
+<!-- PAGE 5 : FINAL GIFT -->
+
+
+<div class="page" id="page5">
+
+
+<h1>
+🎁 A Special Gift For Mithoo ❤️
+</h1>
+
+
+
+<div id="giftBox" onclick="openGift()">
+
+🎁
+
+</div>
+
+
+
+<p id="giftText">
+
+Tap the gift box to open your surprise ❤️
+
+</p>
+
+
+
+<div id="certificate" style="display:none;">
+
+
+<h2>
+
+🏆 Official Certificate 🏆
+
+</h2>
+
+
+<p>
+
+
+This certificate proudly confirms that:
+
+
+<br><br>
+
+
+<b>
+Mithoo ❤️
+</b>
+
+
+<br><br>
+
+
+is officially:
+
+
+<br><br>
+
+
+🌹 The World's Most Special Girlfriend 🌹
+
+
+<br><br>
+
+
+Awarded for:
+
+
+<br>
+
+
+✨ Making me smile
+
+
+<br>
+
+✨ Being my happiness
+
+
+<br>
+
+✨ Stealing my heart forever
+
+
+<br><br>
+
+
+Issued with unlimited love ❤️
+
+
+</p>
+
+
+
+<h1>
+
+Happy Girlfriend Day Mithoo ❤️🎉
+
+</h1>
+
+
+
+<p>
+
+
+You are not my female friend...
+
+
+<br><br>
+
+
+You are my girlfriend 🥰❤️ (MY POV)
+
+
+<br><br>
+
+
+Thank you for being you.
+
+<br><br>
+
+
+Forever yours ❤️ (MY POV)
+
+
+</p>
+
+
+
+<h2>
+
+🥰❤️✨😘💕
+
+</h2>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<script>
+
+
+
+/* PASSWORD */
+
+
+function unlock(){
+
+
+let pass=document.getElementById("password").value;
+
+
+
+if(pass==="mithoo"){
+
+
+document.getElementById("lockPage")
+.classList.remove("active");
+
+
+document.getElementById("page1")
+.classList.add("active");
+
+
+}
+
+
+else{
+
+
+document.getElementById("error").innerHTML=
+
+"Wrong password 😜 Only Mithoo knows this ❤️";
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+/* WRONG BUTTON GAME */
+
+
+let size=17;
+
+
+
+function wrongChoice(btn){
+
+
+let x=Math.random()*(window.innerWidth-150);
+
+let y=Math.random()*(window.innerHeight-100);
+
+
+
+btn.style.position="fixed";
+
+btn.style.left=x+"px";
+
+btn.style.top=y+"px";
+
+
+
+size+=5;
+
+
+
+let mithoo=document.getElementById("mithooBtn");
+
+
+
+mithoo.style.fontSize=size+"px";
+
+mithoo.style.padding=(size/2)+"px";
+
+
+
+document.getElementById("message").innerHTML=
+
+"Wrong choice 😜❤️ Only Mithoo is allowed!";
+
+
+}
+
+
+
+
+
+
+
+
+/* PAGE CHANGE */
+
+
+function nextPage(number){
+
+
+
+document.querySelectorAll(".page")
+
+.forEach(function(page){
+
+
+page.classList.remove("active");
+
+
+});
+
+
+
+document.getElementById("page"+number)
+
+.classList.add("active");
+
+
+
+createHearts();
+
+
+
+if(number===2){
+
+startScanner();
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+
+/* BEAUTY SCANNER */
+
+
+function startScanner(){
+
+
+let text=document.getElementById("scanText");
+
+
+setTimeout(function(){
+
+text.innerHTML="Scanning eyelashes... 👀✨";
+
+},1000);
+
+
+
+setTimeout(function(){
+
+text.innerHTML="Checking dimples... 😊❤️";
+
+},2000);
+
+
+
+setTimeout(function(){
+
+
+text.innerHTML="Result Found 😍";
+
+
+document.getElementById("scanComplete")
+.style.display="block";
+
+
+document.getElementById("beautyResult")
+.style.display="block";
+
+
+},3000);
+
+
+
+}
+
+
+
+
+
+
+
+
+
+/* HEART BEAT */
+
+
+setInterval(function(){
+
+
+let heart=document.getElementById("heartbeat");
+
+
+if(heart){
+
+
+heart.style.transform="scale(1.3)";
+
+
+setTimeout(function(){
+
+
+heart.style.transform="scale(1)";
+
+
+},300);
+
+
+}
+
+
+},800);
+
+
+
+
+
+
+
+
+
+
+/* GIFT OPEN */
+
+
+function openGift(){
+
+
+document.getElementById("giftBox")
+
+.style.display="none";
+
+
+
+document.getElementById("giftText")
+
+.innerHTML=
+
+"Opening your special gift... ❤️✨";
+
+
+
+setTimeout(function(){
+
+
+document.getElementById("giftText")
+
+.style.display="none";
+
+
+
+document.getElementById("certificate")
+
+.style.display="block";
+
+
+
+fireworks();
+
+
+
+},1500);
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* HEARTS */
+
+
+function createHearts(){
+
+
+
+for(let i=0;i<20;i++){
+
+
+let heart=document.createElement("div");
+
+
+heart.innerHTML="❤️";
+
+
+heart.className="heart";
+
+
+heart.style.left=Math.random()*100+"%";
+
+
+heart.style.animationDuration=
+
+(3+Math.random()*5)+"s";
+
+
+
+document.body.appendChild(heart);
+
+
+
+setTimeout(function(){
+
+
+heart.remove();
+
+
+},6000);
+
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+/* FIREWORKS */
+
+
+function fireworks(){
+
+
+
+for(let i=0;i<60;i++){
+
+
+let fire=document.createElement("div");
+
+
+fire.innerHTML="❤️";
+
+
+fire.style.position="fixed";
+
+
+fire.style.left="50%";
+
+
+fire.style.top="50%";
+
+
+fire.style.fontSize=
+
+(15+Math.random()*30)+"px";
+
+
+fire.style.color="#ff4081";
+
+
+
+let x=(Math.random()-0.5)*window.innerWidth;
+
+let y=(Math.random()-0.5)*window.innerHeight;
+
+
+
+fire.animate([
+
+
+{
+
+transform:"translate(0,0)",
+
+opacity:1
+
+},
+
+
+{
+
+transform:`translate(${x}px,${y}px)`,
+
+opacity:0
+
+}
+
+
+],{
+
+
+duration:1500
+
+});
+
+
+
+document.body.appendChild(fire);
+
+
+
+setTimeout(()=>fire.remove(),1600);
+
+
+
+}
+
+
+}
+
+
+
+</script>
+
+
+</body>
+
+</html>
